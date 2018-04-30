@@ -8,7 +8,7 @@ In line with previous Platform installers, 6.4 is a cumulative release that cont
   * Configuration of these updates is through the Diagnostics Tools / Earth Rotation Data menu.
   * Several pre-configured Internet data source URIs are provided and the application will accept a user provided URI if required.
   * A Windows schedule task is provided to automate the download process on a configurable daily, weekly or monthly basis.
-  * An automatic update can be triggered manually from the Diagnostics application.
+  * An Internet update can also be triggered manually from the Diagnostics application.
 * Rotator Simulator - The relative Move command has been improved so that relative moves outside the range -360 to 360 are rejected while moves inside the range -360 to +360 are accepted with the target forced to the range 0 to 360. This matches the specification more accurately; thanks to Steve Barkes for finding this.
 * Focuser Simulator - Now has a short delay after a move before IsMoving returns false.
 * Focuser Simulator - Now has a logging function and check box to enable this.
